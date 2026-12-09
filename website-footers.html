@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>TAYGO | Website Page Footers</title>
+
+    <!-- Tailwind CSS v4 (Play CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/icons.css" />
+    <link rel="stylesheet" href="css/buttons.css" />
+    <link rel="stylesheet" href="css/navigation.css" />
+    <link rel="stylesheet" href="css/website-settings.css" />
+    <link rel="stylesheet" href="css/website-footer.css" />
+  </head>
+
+  <body
+    class="bg-(--white)"
+    data-page="settings"
+    data-sidebar="collapsed"
+    data-secondary-nav="website-settings"
+    data-secondary-page="website-footers"
+  >
+    <div class="flex min-h-screen">
+      <!-- Reusable Primary Sidebar -->
+      <div id="sidebar-container" class="shrink-0"></div>
+
+      <!-- Right Section -->
+      <div class="flex-1 flex flex-col min-w-0">
+        <!-- Website Settings Header Bar -->
+        <header
+          class="h-16 bg-(--white) border-b border-(--border) flex shrink-0 items-center justify-between px-5 text-(--heading)"
+        >
+          <!-- Title -->
+          <div class="flex items-center gap-2">
+            <span class="icon icon-settings size-5" aria-hidden="true"></span>
+
+            <h1 class="text-xl font-medium">Website Settings</h1>
+          </div>
+
+          <!-- Header Actions -->
+          <div class="flex items-center gap-2.5">
+            <!-- Back to Page Editor Button -->
+            <button type="button" class="btn btn-outline">
+              <span class="icon icon-back size-4" aria-hidden="true"></span>
+              Back to Page Editor
+            </button>
+            <!-- Save Button -->
+            <button type="button" class="btn btn-primary">
+              <span class="icon icon-save size-4" aria-hidden="true"></span>
+              Save
+            </button>
+          </div>
+        </header>
+        <!-- Content Layout -->
+        <div class="flex flex-1">
+          <!-- Reusable Secondary Sidebar -->
+          <div id="secondary-sidebar-container" class="w-60 shrink-0"></div>
+
+          <!-- Main Content -->
+          <main class="flex-1 min-w-0 bg-(--white) p-6">
+            <div class="w-full max-w-[540px] mx-auto">
+              <!-- Content Header -->
+              <div class="flex items-center justify-between gap-3">
+                <h2 class="text-[22px] font-medium text-(--heading)">
+                  Website Page Footers
+                </h2>
+
+                <button type="button" class="btn btn-primary">
+                  <span
+                    class="icon icon-preview size-4"
+                    aria-hidden="true"
+                  ></span>
+                  Preview
+                </button>
+              </div>
+              <!-- Description -->
+              <p class="mt-3 text-sm text-(--body) leading-relaxed">
+                This information will be used to set your consumer direct pin
+                location on the loan officer map.
+              </p>
+
+              <!-- Footer Settings Section -->
+              <section class="mt-6">
+                <!-- Detailed View -->
+                <div class="footer-setting">
+                  <div class="footer-setting-row">
+                    <span>Detailed View</span>
+
+                    <span
+                      class="icon icon-chevron-down size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </div>
+                </div>
+
+                <!-- Business Name -->
+                <div class="footer-setting">
+                  <div class="footer-setting-row">
+                    <span>Business Name</span>
+
+                    <span
+                      class="icon icon-chevron-down size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </div>
+                </div>
+
+                <!-- Logo Section -->
+                <div class="footer-setting expanded">
+                  <div class="footer-setting-row">
+                    <span>Logo</span>
+
+                    <span
+                      class="icon icon-chevron-down size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </div>
+
+                  <div class="footer-setting-content">
+                    <!-- Logo Options -->
+                    <div class="flex flex-wrap gap-2.5">
+                      <!-- Selected Color Logo -->
+                      <div class="logo-card selected">
+                        <img
+                          src="assets/images/mortgage-logo-color.svg"
+                          alt="Mortgage color logo"
+                        />
+                      </div>
+
+                      <!-- Dark Logo -->
+                      <div class="logo-card">
+                        <img
+                          src="assets/images/mortgage-logo-dark.svg"
+                          alt="Mortgage dark logo"
+                        />
+                      </div>
+                    </div>
+
+                    <!-- Add Logo Button -->
+                    <button type="button" class="btn btn-text mt-4">
+                      <span
+                        class="icon icon-plus size-3"
+                        aria-hidden="true"
+                      ></span>
+                      Add Logo
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Phone Number -->
+                <div class="footer-setting">
+                  <div class="footer-setting-row">
+                    <span>Phone Number</span>
+
+                    <span
+                      class="icon icon-chevron-down size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </div>
+                </div>
+
+                <!-- Address -->
+                <div class="footer-setting">
+                  <div class="footer-setting-row">
+                    <span>Address</span>
+
+                    <span
+                      class="icon icon-chevron-down size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </div>
+                </div>
+
+                <!-- Subscribe -->
+                <div class="footer-setting">
+                  <div class="footer-setting-row">
+                    <span>Subscribe</span>
+
+                    <span
+                      class="icon icon-chevron-down size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </div>
+                </div>
+
+                <!-- Copyright Text -->
+                <div class="footer-setting">
+                  <div class="footer-setting-row">
+                    <span>Copyright Text</span>
+
+                    <span
+                      class="icon icon-chevron-down size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </div>
+                </div>
+
+                <!-- Social Accounts -->
+                <div class="footer-setting expanded">
+                  <div class="footer-setting-row">
+                    <span>Social Accounts</span>
+
+                    <span
+                      class="icon icon-chevron-down size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </div>
+
+                  <div class="footer-setting-content">
+                    <div class="flex flex-col gap-3">
+                      <!-- Facebook -->
+                      <div class="flex items-center gap-2">
+                        <!-- Drag Handle -->
+                        <span
+                          class="icon icon-grip size-5 text-(--muted)"
+                          aria-hidden="true"
+                        ></span>
+                        <div class="settings-input-group">
+                          <!-- Account Name -->
+                          <span class="settings-input-label"> Facebook </span>
+
+                          <!-- Link Field -->
+                          <div class="settings-link-field">
+                            <span
+                              class="icon icon-link size-5"
+                              aria-hidden="true"
+                            ></span>
+
+                            <input
+                              type="text"
+                              value="www.facebook.com/business/?source=bookmark"
+                              aria-label="Facebook link"
+                              readonly
+                            />
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Twitter -->
+                      <div class="flex items-center gap-2">
+                        <!-- Drag Handle -->
+                        <span
+                          class="icon icon-grip size-5 text-(--muted)"
+                          aria-hidden="true"
+                        ></span>
+                        <div class="settings-input-group">
+                          <!-- Account Name -->
+                          <span class="settings-input-label"> Twitter </span>
+
+                          <!-- Link Field -->
+                          <div class="settings-link-field">
+                            <span
+                              class="icon icon-link size-5"
+                              aria-hidden="true"
+                            ></span>
+
+                            <input
+                              type="text"
+                              value="www.twitter.com/business/?source=bookmark"
+                              aria-label="Twitter link"
+                              readonly
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Add Account Button -->
+                    <button type="button" class="btn btn-text mt-4">
+                      <span
+                        class="icon icon-plus size-3"
+                        aria-hidden="true"
+                      ></span>
+                      Add Account
+                    </button>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </main>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

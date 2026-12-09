@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>TAYGO | Dialers</title>
+
+    <!-- Tailwind CSS v4 (Play CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/icons.css" />
+    <link rel="stylesheet" href="css/buttons.css" />
+    <link rel="stylesheet" href="css/navigation.css" />
+    <link rel="stylesheet" href="css/dialer.css" />
+  </head>
+
+  <body
+    class="bg-(--white)"
+    data-page="dialers"
+    data-sidebar="expanded"
+    data-secondary-nav="dialer"
+    data-secondary-page="outgoing-calls"
+  >
+    <div class="flex min-h-screen">
+      <!-- Reusable Primary Sidebar -->
+      <div id="sidebar-container" class="shrink-0"></div>
+
+      <!-- Right Section -->
+      <div class="flex-1 flex flex-col min-w-0">
+        <!-- Dialers Header -->
+        <header
+          class="h-16 bg-(--white) border-b border-(--border) flex shrink-0 items-center justify-between px-5 text-(--heading)"
+        >
+          <!-- Title -->
+          <div class="flex items-center gap-2">
+            <span class="icon icon-dialers size-5" aria-hidden="true"></span>
+
+            <h1 class="text-xl font-medium">Dialers</h1>
+          </div>
+        </header>
+        <!-- Content Layout -->
+        <div class="flex flex-1">
+          <!-- Secondary Sidebar -->
+          <div id="secondary-sidebar-container" class="w-60 shrink-0"></div>
+
+          <!-- Outgoing Services Panel -->
+          <aside class="w-60 shrink-0 bg-(--white) border-r border-(--border)">
+            <!-- Panel Header -->
+            <div class="dialer-panel-title">
+              <h2>Outgoing Services</h2>
+
+              <button type="button" class="btn btn-text">
+                <span class="icon icon-plus size-3" aria-hidden="true"></span>
+                New
+              </button>
+            </div>
+
+            <!-- Services List -->
+            <div class="p-2">
+              <div
+                class="flex items-center min-h-8 bg-(--grey-200) rounded-md px-2.5 text-sm font-medium text-(--heading)"
+              >
+                Outgoing Transfer Group
+              </div>
+            </div>
+          </aside>
+
+          <!-- Main Content -->
+          <main class="flex-1 min-w-0 bg-(--white)">
+            <!-- Auto Dialer Header -->
+            <div
+              class="flex items-center justify-between gap-3 px-5 min-h-[60px] border-b border-(--border)"
+            >
+              <!-- Title and Status -->
+              <div class="flex items-center gap-2.5">
+                <h2 class="text-[22px] font-medium text-(--heading)">
+                  Auto Dialer
+                </h2>
+
+                <span class="status-badge status-inactive">
+                  <span class="status-dot"></span>
+                  Inactive
+                </span>
+              </div>
+
+              <!-- Header Actions -->
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" class="btn btn-outline">
+                  <span class="icon icon-save size-4" aria-hidden="true"></span>
+                  Save
+                </button>
+
+                <button type="button" class="btn btn-primary" disabled>
+                  <span
+                    class="icon icon-start size-4"
+                    aria-hidden="true"
+                  ></span>
+                  Start
+                </button>
+              </div>
+            </div>
+
+            <!-- Description -->
+            <div class="px-5 pt-2">
+              <p class="text-sm text-(--body) leading-relaxed max-w-[540px]">
+                The settings below handle your Auto Dialer service initiated
+                from your CRM on the schedule set below.
+              </p>
+            </div>
+
+            <!-- Tab Navigation -->
+            <nav
+              class="flex items-center mt-15 px-3 border-b border-(--border) overflow-x-auto"
+            >
+              <button type="button" class="dialer-tab">Schedule</button>
+
+              <button type="button" class="dialer-tab">Target</button>
+
+              <button type="button" class="dialer-tab">Engage</button>
+
+              <button type="button" class="dialer-tab active">Transfer</button>
+
+              <button type="button" class="dialer-tab">Voice Mail</button>
+
+              <button type="button" class="dialer-tab">Set Status Tags</button>
+            </nav>
+
+            <!-- Transfer Settings -->
+            <section class="p-4 flex flex-col gap-5">
+              <!-- Associated Numbers -->
+              <div>
+                <p class="text-[15px] text-(--heading) mb-3">
+                  Select associated numbers to this outgoing service:
+                </p>
+
+                <div class="flex items-end gap-2.5 flex-wrap">
+                  <!-- Phone Type -->
+                  <div class="w-[154px] shrink-0">
+                    <span class="dialer-field-label">Phone Type</span>
+
+                    <button type="button" class="dialer-dropdown">
+                      <span>Marketing</span>
+
+                      <span
+                        class="icon icon-chevron-down size-3"
+                        aria-hidden="true"
+                      ></span>
+                    </button>
+                  </div>
+
+                  <!-- Registered Numbers -->
+                  <div class="flex-1 min-w-[180px] max-w-[330px]">
+                    <span class="dialer-field-label">Registered Numbers</span>
+
+                    <button
+                      type="button"
+                      class="dialer-dropdown"
+                      aria-label="Registered Numbers"
+                    >
+                      <span
+                        class="icon icon-messages size-4 text-(--muted)"
+                        aria-hidden="true"
+                      ></span>
+
+                      <span
+                        class="icon icon-chevron-down size-3"
+                        aria-hidden="true"
+                      ></span>
+                    </button>
+                  </div>
+
+                  <!-- Add to List Button -->
+                  <button
+                    type="button"
+                    class="btn btn-primary shrink-0 mb-0.5"
+                    disabled
+                  >
+                    <span
+                      class="icon icon-preview size-4"
+                      aria-hidden="true"
+                    ></span>
+
+                    Add to List
+                  </button>
+                </div>
+              </div>
+
+              <!-- Transfer Group -->
+              <div>
+                <span class="dialer-field-label is-question">
+                  Select the Transfer Group to transfer this service to:
+                </span>
+
+                <div class="w-full max-w-[330px]">
+                  <button type="button" class="dialer-dropdown">
+                    <span>Automation</span>
+
+                    <span
+                      class="icon icon-chevron-down size-3"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Greeting Message -->
+              <div>
+                <span class="dialer-field-label">
+                  Select greeting message template
+                </span>
+
+                <div class="w-full max-w-[242px]">
+                  <button type="button" class="dialer-dropdown">
+                    <span>Greeting Message 2</span>
+
+                    <span
+                      class="icon icon-chevron-down size-3"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Waiting Message -->
+              <div>
+                <span class="dialer-field-label">
+                  Select waiting message template
+                </span>
+
+                <div class="w-full max-w-[242px]">
+                  <button type="button" class="dialer-dropdown">
+                    <span>Waiting Message 2</span>
+
+                    <span
+                      class="icon icon-chevron-down size-3"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+                </div>
+              </div>
+            </section>
+          </main>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

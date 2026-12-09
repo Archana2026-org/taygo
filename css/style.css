@@ -1,0 +1,64 @@
+:root {
+  /* =========================
+     PRIMITIVE TOKENS (from the Figma colour palette)
+     ========================= */
+
+  /* Primary Colors */
+  --primary: #018270;
+  --primary-50: #f5faf9; /* refresh button background */
+  --primary-100: #cfdfdc; /* refresh button border */
+
+  /* Secondary Colors */
+  --secondary-100: #07b386;
+  --secondary-200: #7b69e5;
+  --secondary-300: #3066be;
+  --secondary-400: #e85fa9;
+
+  /* Neutral Colors */
+  --grey-900: #081d13;
+  --grey-800: #4e5954;
+  --grey-700: #616b67;
+  --grey-600: #838c88;
+  --grey-500: #a8afac;
+  --grey-400: #d2d7d6;
+  --grey-300: #e7e9e9;
+  --grey-200: #f2f3f3;
+  --grey-100: #f7f8f8;
+  --grey-000: #ffffff;
+
+  /* Status Colors */
+  --success: #07b386;
+  --warning: #f58a3c;
+  --error: #f74a46;
+  --attention: #fa706d;
+  --online: #02c94f;
+
+  /* =========================
+     SEMANTIC TOKENS
+     ========================= */
+
+  /* Text Colors */
+  --heading: var(--grey-900);
+  --body: var(--grey-800);
+  --muted: var(--grey-500);
+
+  /* Surface and Border Colors */
+  --border: var(--grey-300);
+  --background: var(--grey-100);
+  --white: var(--grey-000);
+
+  /* Typography */
+  --font-family: "Aktiv Grotesk", Arial, sans-serif;
+}
+
+body {
+  font-family: var(--font-family);
+}
+
+/* Common Icon */
+.icon {
+  display: inline-block;
+  flex-shrink: 0;
+  background-color: currentColor;
+  mask: var(--icon) center / contain no-repeat;
+}

@@ -1,0 +1,55 @@
+/* Common Button */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* Primary Button */
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+.btn-primary:enabled:hover {
+  background-color: var(--secondary-100);
+}
+
+/* Outline Button */
+.btn-outline {
+  background-color: var(--white);
+  border-color: var(--grey-400);
+  color: var(--heading);
+}
+
+.btn-outline:enabled:hover {
+  background-color: var(--grey-200);
+}
+
+/* Text Button */
+.btn-text {
+  background-color: transparent;
+  color: var(--primary);
+  border: none;
+  padding: 0;
+  gap: 6px;
+}
+
+.btn-text:enabled:hover {
+  color: var(--secondary-100);
+}
+
+/* Disabled Button */
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

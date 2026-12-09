@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>TAYGO | Website Page Headers</title>
+
+    <!-- Tailwind CSS v4 (Play CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/icons.css" />
+    <link rel="stylesheet" href="css/buttons.css" />
+    <link rel="stylesheet" href="css/navigation.css" />
+    <link rel="stylesheet" href="css/website-settings.css" />
+  </head>
+
+  <body
+    class="bg-(--white)"
+    data-page="settings"
+    data-sidebar="collapsed"
+    data-secondary-nav="website-settings"
+    data-secondary-page="website-headers"
+  >
+    <div class="flex min-h-screen">
+      <!-- Reusable Primary Sidebar -->
+      <div id="sidebar-container" class="shrink-0"></div>
+
+      <!-- Right Section -->
+      <div class="flex-1 flex flex-col min-w-0">
+        <!-- Website Settings Header -->
+        <header
+          class="h-16 bg-(--white) border-b border-(--border) flex shrink-0 items-center justify-between px-5 text-(--heading)"
+        >
+          <!-- Header Title -->
+          <div class="flex items-center gap-2">
+            <span class="icon icon-settings size-5" aria-hidden="true"></span>
+
+            <h1 class="text-xl font-medium">Website Settings</h1>
+          </div>
+
+          <!-- Header Actions -->
+          <div class="flex items-center gap-2.5">
+            <!-- Back to Page Editor Button -->
+            <button type="button" class="btn btn-outline">
+              <span class="icon icon-back size-4" aria-hidden="true"></span>
+              Back to Page Editor
+            </button>
+            <!-- Save Button -->
+            <button type="button" class="btn btn-primary">
+              <span class="icon icon-save size-4" aria-hidden="true"></span>
+              Save
+            </button>
+          </div>
+        </header>
+        <!-- Content Layout -->
+        <div class="flex flex-1">
+          <!-- Reusable Secondary Sidebar -->
+          <div id="secondary-sidebar-container" class="w-60 shrink-0"></div>
+
+          <!-- Main Content -->
+          <main class="flex-1 min-w-0 bg-(--white) p-6">
+            <div class="w-full max-w-[540px] mx-auto">
+              <!-- Content Header -->
+              <div class="flex items-center justify-between gap-3">
+                <h2 class="text-[22px] font-medium text-(--heading)">
+                  Website Page Headers
+                </h2>
+
+                <button type="button" class="btn btn-primary">
+                  <span
+                    class="icon icon-preview size-4"
+                    aria-hidden="true"
+                  ></span>
+                  Preview
+                </button>
+              </div>
+              <!-- Description -->
+              <p class="mt-3 text-sm text-(--body) leading-relaxed">
+                This information will be used to set your consumer direct pin
+                location on the loan officer map.
+              </p>
+              <!-- Navigation Menu Section -->
+              <section class="mt-8 pb-5 border-b border-(--border)">
+                <h3 class="text-sm font-medium text-(--heading)">
+                  Navigation Menu
+                </h3>
+
+                <div class="flex flex-col gap-3 mt-5">
+                  <!-- Navigation Menu Item -->
+                  <div class="flex items-center gap-2">
+                    <!-- Drag Handle -->
+                    <span
+                      class="icon icon-grip size-5 text-(--muted)"
+                      aria-hidden="true"
+                    ></span>
+
+                    <!-- Input Group -->
+                    <div class="settings-input-group">
+                      <!-- Menu Name -->
+                      <span class="settings-input-label"> Home Page </span>
+
+                      <!-- Link Field -->
+                      <div class="settings-link-field">
+                        <span
+                          class="icon icon-link size-5"
+                          aria-hidden="true"
+                        ></span>
+
+                        <input
+                          type="text"
+                          placeholder="Enter link"
+                          aria-label="Home Page link"
+                          readonly
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center gap-2">
+                    <!-- Drag Handle -->
+                    <span
+                      class="icon icon-grip size-5 text-(--muted)"
+                      aria-hidden="true"
+                    ></span>
+                    <div class="settings-input-group">
+                      <!-- Menu Name -->
+                      <span class="settings-input-label"> About Us </span>
+
+                      <!-- Link Field -->
+                      <div class="settings-link-field">
+                        <span
+                          class="icon icon-link size-5"
+                          aria-hidden="true"
+                        ></span>
+
+                        <input
+                          type="text"
+                          placeholder="Enter link"
+                          aria-label="About Us link"
+                          readonly
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center gap-2">
+                    <!-- Drag Handle -->
+                    <span
+                      class="icon icon-grip size-5 text-(--muted)"
+                      aria-hidden="true"
+                    ></span>
+                    <div class="settings-input-group">
+                      <!-- Menu Name -->
+                      <span class="settings-input-label"> Contact Us </span>
+
+                      <!-- Link Field -->
+                      <div class="settings-link-field">
+                        <span
+                          class="icon icon-link size-5"
+                          aria-hidden="true"
+                        ></span>
+
+                        <input
+                          type="text"
+                          placeholder="Enter link"
+                          aria-label="Contact Us link"
+                          readonly
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Add Menu Item Button -->
+                <button type="button" class="btn btn-text mt-4">
+                  <span class="icon icon-plus size-3" aria-hidden="true"></span>
+                  Add Menu Item
+                </button>
+              </section>
+
+              <!-- Button Menu Section -->
+              <section class="mt-8 pb-5 border-b border-(--border)">
+                <h3 class="text-sm font-medium text-(--heading)">Button</h3>
+
+                <div class="flex flex-col gap-3 mt-5">
+                  <!-- Button Item -->
+                  <div class="flex items-center gap-2">
+                    <!-- Drag Handle -->
+                    <span
+                      class="icon icon-grip size-5 text-(--muted)"
+                      aria-hidden="true"
+                    ></span>
+
+                    <!-- Input Group -->
+                    <div class="settings-input-group is-highlighted">
+                      <!-- Menu Name -->
+                      <span class="settings-input-label"> Sign In </span>
+
+                      <!-- Link Field -->
+                      <div class="settings-link-field">
+                        <span
+                          class="icon icon-link size-5"
+                          aria-hidden="true"
+                        ></span>
+
+                        <input
+                          type="text"
+                          placeholder="Enter link"
+                          aria-label="Sign In link"
+                          readonly
+                        />
+                      </div>
+                    </div>
+
+                    <!-- Color Swatch -->
+                    <div
+                      class="color-swatch"
+                      style="--swatch-color: #000000"
+                      role="img"
+                      aria-label="Button color: Black"
+                    >
+                      <span></span>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center gap-2">
+                    <!-- Drag Handle -->
+                    <span
+                      class="icon icon-grip size-5 text-(--muted)"
+                      aria-hidden="true"
+                    ></span>
+
+                    <div class="settings-input-group">
+                      <!-- Menu Name -->
+                      <span class="settings-input-label"> Sign Up </span>
+
+                      <!-- Link Field -->
+                      <div class="settings-link-field">
+                        <span
+                          class="icon icon-link size-5"
+                          aria-hidden="true"
+                        ></span>
+
+                        <input
+                          type="text"
+                          placeholder="Enter link"
+                          aria-label="Sign Up link"
+                          readonly
+                        />
+                      </div>
+                    </div>
+
+                    <!-- Color Swatch -->
+                    <div
+                      class="color-swatch"
+                      style="--swatch-color: #000000"
+                      role="img"
+                      aria-label="Button color: Black"
+                    >
+                      <span></span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Add Button -->
+                <button type="button" class="btn btn-text mt-4">
+                  <span class="icon icon-plus size-3" aria-hidden="true"></span>
+                  Add Button
+                </button>
+              </section>
+            </div>
+          </main>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

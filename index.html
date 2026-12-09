@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>TAYGO | Dashboard</title>
+
+    <!-- Tailwind CSS v4 (Play CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/icons.css" />
+    <link rel="stylesheet" href="css/buttons.css" />
+    <link rel="stylesheet" href="css/navigation.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+  </head>
+
+  <body class="bg-(--background)" data-page="analytics">
+    <div class="flex min-h-screen">
+      <!-- Reusable Sidebar -->
+      <div id="sidebar-container" class="shrink-0"></div>
+
+      <!-- Right Section -->
+      <div class="flex-1 flex flex-col min-w-0">
+        <!-- Header -->
+        <header
+          class="h-16 bg-(--white) border-b border-(--border) flex shrink-0 items-center px-[25px] gap-2 text-(--heading)"
+        >
+          <span class="icon icon-dashboard size-5" aria-hidden="true"></span>
+          <h1 class="text-xl font-medium">Analytics Dashboard</h1>
+        </header>
+
+        <!-- Main Content -->
+        <main class="flex-1 p-6 bg-(--background)">
+          <!-- Date Range Filters -->
+          <section class="flex justify-end mb-5">
+            <!-- Filter Buttons -->
+            <div
+              class="flex bg-(--white) border border-(--border) rounded-md overflow-hidden divide-x divide-(--border)"
+            >
+              <button type="button" class="date-filter">1 Hr</button>
+
+              <button type="button" class="date-filter">2 Hr</button>
+
+              <button type="button" class="date-filter">1 Day</button>
+
+              <button type="button" class="date-filter">2 Days</button>
+
+              <button type="button" class="date-filter active">1 Week</button>
+
+              <button type="button" class="date-filter">2 Weeks</button>
+
+              <button type="button" class="date-filter">
+                Custom
+                <span
+                  class="icon icon-chevron-down size-3"
+                  aria-hidden="true"
+                ></span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Dashboard Grid -->
+          <section class="@container grid grid-cols-12 gap-5">
+            <!-- Row 1: Metric Cards -->
+            <!-- Conversion Rate Card -->
+            <article
+              class="dashboard-card metric-card col-span-12 @min-[560px]:col-span-6 @min-[1140px]:col-span-3"
+            >
+              <!-- Card Header -->
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-[15px] font-medium text-(--heading)">
+                  Conversion Rate
+                </h2>
+
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <!-- Period Filter -->
+                  <button type="button" class="card-filter">
+                    Week
+                    <span
+                      class="icon icon-chevron-down size-3"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+
+                  <!-- Refresh Button -->
+                  <button
+                    type="button"
+                    class="card-refresh"
+                    aria-label="Refresh conversion rate"
+                  >
+                    <span
+                      class="icon icon-refresh size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Trend Indicator -->
+              <div
+                class="flex items-center gap-1 mt-2 text-[15px] font-medium trend-positive"
+              >
+                <span
+                  class="icon icon-arrow-up size-4"
+                  aria-hidden="true"
+                ></span>
+
+                <span>50%</span>
+
+                <span>in last week</span>
+              </div>
+
+              <!-- Metric Value and Graph -->
+              <div class="flex items-end justify-between gap-3 mt-auto pt-4">
+                <!-- Metric Value -->
+                <div class="text-(--grey-700)">
+                  <span class="text-[55px] font-medium leading-none">15 %</span>
+                </div>
+
+                <!-- Mini Graph -->
+                <img
+                  src="assets/images/graphs/trend-up.svg"
+                  class="w-14 h-auto shrink-0"
+                  alt="Upward conversion rate trend"
+                />
+              </div>
+            </article>
+
+            <!-- Average Session Card -->
+            <article
+              class="dashboard-card metric-card col-span-12 @min-[560px]:col-span-6 @min-[1140px]:col-span-3"
+            >
+              <!-- Card Header -->
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-[15px] font-medium text-(--heading)">
+                  Average Session
+                </h2>
+
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <!-- Period Filter -->
+                  <button type="button" class="card-filter">
+                    Week
+                    <span
+                      class="icon icon-chevron-down size-3"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+
+                  <!-- Refresh Button -->
+                  <button
+                    type="button"
+                    class="card-refresh"
+                    aria-label="Refresh average session"
+                  >
+                    <span
+                      class="icon icon-refresh size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Trend Indicator -->
+              <div
+                class="flex items-center gap-1 mt-2 text-[15px] font-medium trend-negative"
+              >
+                <span
+                  class="icon icon-arrow-down size-4"
+                  aria-hidden="true"
+                ></span>
+
+                <span>12%</span>
+
+                <span>in last week</span>
+              </div>
+
+              <!-- Metric Value and Graph -->
+              <div class="flex items-end justify-between gap-3 mt-auto pt-4">
+                <!-- Metric Value -->
+                <div class="text-(--grey-700)">
+                  <span class="text-[55px] font-medium leading-none"
+                    >8 min</span
+                  >
+                </div>
+
+                <!-- Mini Graph -->
+                <img
+                  src="assets/images/graphs/trend-down.svg"
+                  class="w-14 h-auto shrink-0"
+                  alt="Downward average session trend"
+                />
+              </div>
+            </article>
+
+            <!-- New Users Card -->
+            <article
+              class="dashboard-card metric-card col-span-12 @min-[560px]:col-span-6 @min-[1140px]:col-span-3"
+            >
+              <!-- Card Header -->
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-[15px] font-medium text-(--heading)">
+                  New Users
+                </h2>
+
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <!-- Period Filter -->
+                  <button type="button" class="card-filter">
+                    Week
+                    <span
+                      class="icon icon-chevron-down size-3"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+
+                  <!-- Refresh Button -->
+                  <button
+                    type="button"
+                    class="card-refresh"
+                    aria-label="Refresh new users"
+                  >
+                    <span
+                      class="icon icon-refresh size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Trend Indicator -->
+              <div
+                class="flex items-center gap-1 mt-2 text-[15px] font-medium trend-positive"
+              >
+                <span
+                  class="icon icon-arrow-up size-4"
+                  aria-hidden="true"
+                ></span>
+
+                <span>15%</span>
+
+                <span>in last week</span>
+              </div>
+
+              <!-- Metric Value and Graph -->
+              <div class="flex items-end justify-between gap-3 mt-auto pt-4">
+                <!-- Metric Value -->
+                <div class="text-(--grey-700)">
+                  <span class="text-[55px] font-medium leading-none">59</span>
+                </div>
+
+                <!-- Mini Graph -->
+                <img
+                  src="assets/images/graphs/trend-up.svg"
+                  class="w-14 h-auto shrink-0"
+                  alt="Upward new users trend"
+                />
+              </div>
+            </article>
+
+            <!-- Bounce Rate Card -->
+            <article
+              class="dashboard-card metric-card col-span-12 @min-[560px]:col-span-6 @min-[1140px]:col-span-3"
+            >
+              <!-- Card Header -->
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-[15px] font-medium text-(--heading)">
+                  Bounce Rate
+                </h2>
+
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <!-- Period Filter -->
+                  <button type="button" class="card-filter">
+                    Week
+                    <span
+                      class="icon icon-chevron-down size-3"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+
+                  <!-- Refresh Button -->
+                  <button
+                    type="button"
+                    class="card-refresh"
+                    aria-label="Refresh bounce rate"
+                  >
+                    <span
+                      class="icon icon-refresh size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Trend Indicator -->
+              <div
+                class="flex items-center gap-1 mt-2 text-[15px] font-medium trend-negative"
+              >
+                <span
+                  class="icon icon-arrow-down size-4"
+                  aria-hidden="true"
+                ></span>
+
+                <span>62%</span>
+
+                <span>in last week</span>
+              </div>
+
+              <!-- Metric Value and Graph -->
+              <div class="flex items-end justify-between gap-3 mt-auto pt-4">
+                <!-- Metric Value -->
+                <div class="text-(--grey-700)">
+                  <span class="text-[55px] font-medium leading-none">2 %</span>
+                </div>
+
+                <!-- Mini Graph -->
+                <img
+                  src="assets/images/graphs/trend-down.svg"
+                  class="w-14 h-auto shrink-0"
+                  alt="Downward bounce rate trend"
+                />
+              </div>
+            </article>
+
+            <!-- Row 2: Total Users and Sessions -->
+            <!-- Total Users Card -->
+            <article
+              class="dashboard-card chart-card col-span-12 @min-[800px]:col-span-6"
+            >
+              <!-- Card Header -->
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-[15px] font-medium text-(--heading)">
+                  Total Users
+                </h2>
+
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <!-- Period Filter -->
+                  <button type="button" class="card-filter">
+                    Month
+                    <span
+                      class="icon icon-chevron-down size-3"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+
+                  <!-- Refresh Button -->
+                  <button
+                    type="button"
+                    class="card-refresh"
+                    aria-label="Refresh total users"
+                  >
+                    <span
+                      class="icon icon-refresh size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Graph -->
+              <div class="mt-6">
+                <img
+                  src="assets/images/graphs/total-users.svg"
+                  class="w-full h-auto"
+                  alt="Total users by acquisition channel"
+                />
+              </div>
+            </article>
+
+            <!-- Sessions Card -->
+            <article
+              class="dashboard-card chart-card col-span-12 @min-[800px]:col-span-6"
+            >
+              <!-- Card Header -->
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-[15px] font-medium text-(--heading)">
+                  Sessions
+                </h2>
+
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <!-- Period Filter -->
+                  <button type="button" class="card-filter">
+                    Month
+                    <span
+                      class="icon icon-chevron-down size-3"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+
+                  <!-- Refresh Button -->
+                  <button
+                    type="button"
+                    class="card-refresh"
+                    aria-label="Refresh sessions"
+                  >
+                    <span
+                      class="icon icon-refresh size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Graph -->
+              <div class="mt-6">
+                <img
+                  src="assets/images/graphs/sessions.svg"
+                  class="w-full h-auto"
+                  alt="Sessions by date"
+                />
+              </div>
+            </article>
+
+            <!-- Row 3: Unique Devices, Unique Locations and Custom Events -->
+            <!-- Unique Devices Card -->
+            <article
+              class="dashboard-card chart-card col-span-12 @min-[800px]:col-span-6 @min-[1140px]:col-span-3"
+            >
+              <!-- Card Header -->
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-[15px] font-medium text-(--heading)">
+                  Unique Devices
+                </h2>
+
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <!-- Period Filter -->
+                  <button type="button" class="card-filter">
+                    Today
+                    <span
+                      class="icon icon-chevron-down size-3"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+
+                  <!-- Refresh Button -->
+                  <button
+                    type="button"
+                    class="card-refresh"
+                    aria-label="Refresh unique devices"
+                  >
+                    <span
+                      class="icon icon-refresh size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Graph -->
+              <div class="mt-6">
+                <img
+                  src="assets/images/graphs/unique-devices.svg"
+                  class="w-full h-auto"
+                  alt="Unique devices by date"
+                />
+              </div>
+            </article>
+
+            <!-- Unique Locations Card -->
+            <article
+              class="dashboard-card chart-card col-span-12 @min-[800px]:col-span-6 @min-[1140px]:col-span-3"
+            >
+              <!-- Card Header -->
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-[15px] font-medium text-(--heading)">
+                  Unique Locations
+                </h2>
+
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <!-- Period Filter -->
+                  <button type="button" class="card-filter">
+                    Today
+                    <span
+                      class="icon icon-chevron-down size-3"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+
+                  <!-- Refresh Button -->
+                  <button
+                    type="button"
+                    class="card-refresh"
+                    aria-label="Refresh unique locations"
+                  >
+                    <span
+                      class="icon icon-refresh size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Graph -->
+              <div class="mt-6">
+                <img
+                  src="assets/images/graphs/unique-locations.svg"
+                  class="w-full h-auto"
+                  alt="Unique locations by date"
+                />
+              </div>
+            </article>
+
+            <!-- Custom Events Card -->
+            <article
+              class="dashboard-card chart-card col-span-12 @min-[800px]:col-span-6"
+            >
+              <!-- Card Header -->
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-[15px] font-medium text-(--heading)">
+                  Custom Events
+                </h2>
+
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <!-- Period Filter -->
+                  <button type="button" class="card-filter">
+                    Month
+                    <span
+                      class="icon icon-chevron-down size-3"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+
+                  <!-- Refresh Button -->
+                  <button
+                    type="button"
+                    class="card-refresh"
+                    aria-label="Refresh custom events"
+                  >
+                    <span
+                      class="icon icon-refresh size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Custom Events Table -->
+              <div class="mt-6 overflow-x-auto">
+                <table class="events-table w-full text-left">
+                  <thead>
+                    <tr>
+                      <th>Click Event</th>
+                      <th>Number of Clicks</th>
+                      <th>Impressions</th>
+                    </tr>
+                  </thead>
+
+                  <tbody>
+                    <tr>
+                      <td>Registration Button</td>
+                      <td>1963</td>
+                      <td>67%</td>
+                    </tr>
+
+                    <tr>
+                      <td>Login Button</td>
+                      <td>896</td>
+                      <td>55%</td>
+                    </tr>
+
+                    <tr>
+                      <td>Lead Generation</td>
+                      <td>719</td>
+                      <td>42%</td>
+                    </tr>
+
+                    <tr>
+                      <td>Contact Us</td>
+                      <td>480</td>
+                      <td>40%</td>
+                    </tr>
+
+                    <tr>
+                      <td>Subscription</td>
+                      <td>302</td>
+                      <td>36%</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Table Footer -->
+              <div class="mt-auto pt-5">
+                <div
+                  class="flex flex-wrap items-center gap-4 border-t border-(--border) -mx-4 px-4 pt-3"
+                >
+                  <!-- Items Per Page -->
+                  <div
+                    class="flex items-center gap-2 text-[13px] text-(--body)"
+                  >
+                    <span>Items per page:</span>
+
+                    <button type="button" class="table-page-filter">
+                      05
+                      <span
+                        class="icon icon-chevron-down size-3"
+                        aria-hidden="true"
+                      ></span>
+                    </button>
+                  </div>
+
+                  <!-- Item Count -->
+                  <span
+                    class="border-l border-(--border) pl-4 text-sm text-(--grey-500)"
+                  >
+                    10-15 of 780 items
+                  </span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Site Mapping Card -->
+            <article class="dashboard-card chart-card col-span-12">
+              <!-- Card Header -->
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-[15px] font-medium text-(--heading)">
+                  Site Mapping
+                </h2>
+
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <!-- Period Filter -->
+                  <button type="button" class="card-filter">
+                    Month
+                    <span
+                      class="icon icon-chevron-down size-3"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+
+                  <!-- Refresh Button -->
+                  <button
+                    type="button"
+                    class="card-refresh"
+                    aria-label="Refresh site mapping"
+                  >
+                    <span
+                      class="icon icon-refresh size-4"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Graph -->
+              <div class="mt-6">
+                <img
+                  src="assets/images/graphs/sitemap.svg"
+                  loading="lazy"
+                  class="w-full h-auto"
+                  alt="Site mapping"
+                />
+              </div>
+            </article>
+
+            <!-- Geography Card -->
+            <article class="dashboard-card chart-card col-span-12">
+              <!-- Card Header -->
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-[15px] font-medium text-(--heading)">
+                  Geography
+                </h2>
+              </div>
+
+              <!-- Graph -->
+              <div class="mt-6">
+                <img
+                  src="assets/images/graphs/geography.svg"
+                  loading="lazy"
+                  class="w-full h-auto"
+                  alt="Geography"
+                />
+              </div>
+            </article>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

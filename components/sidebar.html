@@ -1,0 +1,195 @@
+<aside
+  id="sidebar"
+  class="sidebar w-60 h-screen shrink-0 bg-(--primary) text-white flex flex-col sticky top-0"
+>
+  <!-- Logo and Notification -->
+  <div class="sidebar-header flex items-center justify-between h-16 px-5">
+    <a href="index.html" class="sidebar-logo-link" aria-label="Go to dashboard">
+      <!-- Expanded Sidebar Logo -->
+      <img
+        class="sidebar-logo"
+        src="assets/images/Taygo-logo.svg"
+        alt="TAYGO"
+      />
+
+      <!-- Collapsed Sidebar Logo -->
+      <img
+        class="sidebar-logo-small"
+        src="assets/images/Taygo-logo-small.svg"
+        alt="TAYGO"
+      />
+    </a>
+
+    <button
+      type="button"
+      class="sidebar-notification cursor-pointer"
+      aria-label="Notifications"
+    >
+      <img src="assets/icons/notification.svg" alt="" />
+    </button>
+  </div>
+
+  <!-- Navigation Menu -->
+  <nav class="sidebar-nav mt-[26px] px-2.5" aria-label="Main">
+    <ul class="flex flex-col gap-0.5">
+      <li>
+        <a
+          href="#"
+          class="nav-item icon-dashboard"
+          data-nav="dashboard"
+          title="Dashboard"
+        >
+          <span>Dashboard</span>
+        </a>
+      </li>
+
+      <li>
+        <a
+          href="#"
+          class="nav-item icon-contacts"
+          data-nav="contacts"
+          title="Contacts"
+        >
+          <span>Contacts</span>
+        </a>
+      </li>
+
+      <li>
+        <a
+          href="#"
+          class="nav-item icon-workflows"
+          data-nav="workflows"
+          title="Workflows"
+        >
+          <span>Workflows</span>
+        </a>
+      </li>
+
+      <li>
+        <a
+          href="dialer.html"
+          class="nav-item icon-dialers"
+          data-nav="dialers"
+          title="Dialers"
+        >
+          <span>Dialers</span>
+        </a>
+      </li>
+
+      <li>
+        <a
+          href="#"
+          class="nav-item icon-messages"
+          data-nav="messages"
+          title="Messages"
+        >
+          <span>Messages</span>
+        </a>
+      </li>
+
+      <li>
+        <a
+          href="#"
+          class="nav-item icon-website-builder"
+          data-nav="website-builder"
+          title="Website Builder"
+        >
+          <span>Website Builder</span>
+        </a>
+      </li>
+
+      <li>
+        <a
+          href="#"
+          class="nav-item icon-form-builder"
+          data-nav="form-builder"
+          title="Form Builder"
+        >
+          <span>Form Builder</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#" class="nav-item icon-apis" data-nav="apis" title="APIs">
+          <span>APIs</span>
+        </a>
+      </li>
+
+      <li>
+        <a
+          href="#"
+          class="nav-item icon-email"
+          data-nav="email"
+          title="Email/SMS Templates"
+        >
+          <span>Email/SMS Templates</span>
+        </a>
+      </li>
+
+      <li>
+        <a
+          href="website-headers.html"
+          class="nav-item icon-settings"
+          data-nav="settings"
+          title="Global Settings"
+        >
+          <span>Global Settings</span>
+        </a>
+      </li>
+
+      <li>
+        <a
+          href="index.html"
+          class="nav-item icon-analytics"
+          data-nav="analytics"
+          title="Insights and Analytics"
+        >
+          <span>Insights and Analytics</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Sidebar Bottom Section -->
+  <div
+    class="sidebar-footer mt-auto flex items-center justify-between h-16 shrink-0 pl-5 pr-4 border-t border-white/10"
+  >
+    <!-- Profile Section -->
+    <!-- Profile Section -->
+    <button
+      type="button"
+      class="sidebar-profile flex items-center gap-1.5 cursor-pointer"
+      aria-label="Account menu"
+    >
+      <span class="relative">
+        <img
+          src="assets/images/profile.png"
+          class="size-7 rounded-full object-cover"
+          alt=""
+        />
+
+        <!-- Online Indicator -->
+        <span
+          class="absolute -bottom-0.5 -right-0.5 size-[11px] rounded-full bg-(--online) border-2 border-white"
+        >
+          <span class="sr-only">Online</span>
+        </span>
+      </span>
+
+      <!-- Chevron Icon -->
+      <span class="icon icon-chevron-down size-3" aria-hidden="true"></span>
+    </button>
+
+    <!-- Collapse Button -->
+    <button
+      id="sidebar-toggle"
+      type="button"
+      aria-label="Collapse sidebar"
+      aria-controls="sidebar"
+      aria-expanded="true"
+      class="size-[30px] flex items-center justify-center cursor-pointer"
+    >
+      <span class="icon icon-collapse size-4" aria-hidden="true"></span>
+    </button>
+  </div>
+</aside>

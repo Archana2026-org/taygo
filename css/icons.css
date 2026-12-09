@@ -1,0 +1,131 @@
+/* Icon Mapping */
+.icon-dashboard {
+  --icon: url("../assets/icons/dashboard.svg");
+}
+
+.icon-contacts {
+  --icon: url("../assets/icons/contacts.svg");
+}
+
+.icon-workflows {
+  --icon: url("../assets/icons/workflows.svg");
+}
+
+.icon-dialers {
+  --icon: url("../assets/icons/dialers.svg");
+}
+
+.icon-messages {
+  --icon: url("../assets/icons/messages.svg");
+}
+
+.icon-website-builder {
+  --icon: url("../assets/icons/website-builder.svg");
+}
+
+.icon-form-builder {
+  --icon: url("../assets/icons/form-builder.svg");
+}
+
+.icon-apis {
+  --icon: url("../assets/icons/apis.svg");
+}
+
+.icon-email {
+  --icon: url("../assets/icons/email.svg");
+}
+
+.icon-settings {
+  --icon: url("../assets/icons/settings.svg");
+}
+
+.icon-analytics {
+  --icon: url("../assets/icons/analytics.svg");
+}
+
+.icon-chevron-down {
+  --icon: url("../assets/icons/chevron-down.svg");
+}
+
+.icon-collapse {
+  --icon: url("../assets/icons/collapse.svg");
+}
+
+.icon-refresh {
+  --icon: url("../assets/icons/refresh.svg");
+}
+
+.icon-arrow-up {
+  --icon: url("../assets/icons/arrow-up.svg");
+}
+
+.icon-arrow-down {
+  --icon: url("../assets/icons/arrow-down.svg");
+}
+
+.icon-back {
+  --icon: url("../assets/icons/back.svg");
+}
+
+.icon-save {
+  --icon: url("../assets/icons/save.svg");
+}
+
+.icon-page-header {
+  --icon: url("../assets/icons/page-header.svg");
+}
+
+.icon-page-footer {
+  --icon: url("../assets/icons/page-footer.svg");
+}
+
+.icon-team {
+  --icon: url("../assets/icons/team.svg");
+}
+
+.icon-loan {
+  --icon: url("../assets/icons/loan.svg");
+}
+
+.icon-reviews {
+  --icon: url("../assets/icons/reviews.svg");
+}
+
+.icon-preview {
+  --icon: url("../assets/icons/preview.svg");
+}
+
+.icon-plus {
+  --icon: url("../assets/icons/plus.svg");
+}
+
+.icon-link {
+  --icon: url("../assets/icons/link.svg");
+}
+.icon-grip {
+  --icon: url("../assets/icons/grip.svg");
+}
+
+.icon-start {
+  --icon: url("../assets/icons/start.svg");
+}
+
+.icon-outgoing-call {
+  --icon: url("../assets/icons/outgoing-call.svg");
+}
+
+.icon-incoming-call {
+  --icon: url("../assets/icons/incoming-call.svg");
+}
+
+.icon-activity-report {
+  --icon: url("../assets/icons/dialer-pad.svg");
+}
+
+.icon-phone-allocation {
+  --icon: url("../assets/icons/phone-allocation.svg");
+}
+
+.icon-waiting-message {
+  --icon: url("../assets/icons/waiting-message.svg");
+}
