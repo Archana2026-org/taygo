@@ -2,7 +2,7 @@
 
 Static Tailwind CSS translation of the TAYGO Figma screens.
 
-**Live demo:** https://YOUR-USERNAME.github.io/taygo/
+**Live demo:** https://Archana2026-org.github.io/taygo/
 
 ## Screens
 
